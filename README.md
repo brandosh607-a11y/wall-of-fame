@@ -1,1 +1,11 @@
-# wall-of-fame
+# Wall of Fame AUTO — @koldheartb30
+## Phone-only setup (GitHub Codespaces)
+1. Extract this ZIP in Files. Create a GitHub repository at https://github.com/new and upload package.json, server.mjs, normalize.mjs, and the public folder (keep index.html inside public). Use Safari desktop website mode if necessary. Alternatively create a Codespace and upload the ZIP into its file explorer, then unzip it in the terminal.
+2. Open a Codespace from the repository's Code > Codespaces menu. In terminal run `nvm install 24`, `nvm use 24`, `npm install`, then `npm start` from the folder containing package.json.
+3. In Ports, forward port 3000 and set visibility Public. Open its forwarded HTTPS URL in Safari. Public visibility means anyone with the URL can view the display/event feed; no private credentials are requested. Do not share the URL if you want to limit exposure.
+4. Start TikTok Mobile Gaming LIVE, broadcast your screen and switch back to the website. The status should say LIVE connected if the connector succeeds. It retries when offline. Codespaces can sleep or exhaust free quota; keep it running. No guarantee of permanent free hosting.
+5. Optional Pocket Host: import public/index.html alone, then enter the forwarded HTTPS backend origin in Controls > Cloud backend URL > Connect automatically. The backend still must run.
+## Test without going LIVE
+Run `DEMO=1 npm start` instead; simulated gifts appear every five seconds and the status explicitly says DEMO. Stop with Ctrl+C and restart normally. Reset the display before going LIVE. Manual controls remain available.
+## Limitations
+Unofficial @tokioapp/connector is subject to TikTok changes, network restrictions, and service availability. No live account connection was tested. Use in accordance with TikTok rules. Scores use gift diamond count when provided, otherwise one point per gift; they are not cash earnings. Streak gifts are counted at completion. Profile images depend on connector payload. Browser stores display locally; backend replay buffer is in memory (10,000 events) and clears on restart. Do not reset during a live session unless desired. No passwords or cookies needed by this project. iOS broadcasting and background behavior must be tested on device.
